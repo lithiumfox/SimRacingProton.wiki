@@ -1,7 +1,7 @@
 ## Test Environment
-OS: Manjaro (Stable) Proprietary (Nvidia) x64
-Steam Native
-Proton Experimental
+- OS: Manjaro (Stable) Proprietary (Nvidia) x64
+- Steam Native
+- Proton Experimental
 
 ## Working So Far
 ### iRacing
