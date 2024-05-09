@@ -15,5 +15,5 @@ Proton Experimental
 - TH8A H-Pattern
 - Fanatec Clubsport
 
-### Detected by Linux, not passed to Wine/Proton:
+## Detected by Linux, not passed to Wine/Proton:
 - VRS DFP
